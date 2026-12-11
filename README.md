@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://thelightcrm.com/crm"><img width="100%" alt="TheLight: From first call to final invoice." src="assets/banner.webp" /></a>
+<a href="https://thelightcrm.com/"><img width="100%" alt="TheLight: From first call to final invoice." src="assets/banner.webp" /></a>
 
 <br />
 
@@ -10,9 +10,9 @@ TheLight is the all-in-one CRM for small businesses and field sales teams: leads
 
 <br />
 
-<a href="https://thelightcrm.com/crm#demo"><img width="282" alt="Request a free demo" src="assets/cta-demo.webp" /></a>
+<a href="https://thelightcrm.com/#demo"><img width="282" alt="Request a free demo" src="assets/cta-demo.webp" /></a>
 
-<a href="https://thelightcrm.com/crm">Website</a> · <a href="https://thelightcrm.com/crm#pricing">Pricing</a> · <a href="https://app.thelightcrm.com">Log in</a>
+<a href="https://thelightcrm.com/">Website</a> · <a href="https://thelightcrm.com/#pricing">Pricing</a> · <a href="https://app.thelightcrm.com">Log in</a>
 
 </div>
 
@@ -32,11 +32,11 @@ TheLight is the all-in-one CRM for small businesses and field sales teams: leads
 ### A look inside
 
 <div align="center">
-  <a href="https://thelightcrm.com/crm"><img width="100%" alt="TheLight pipeline board: new leads, contacted, appointments, and customers, with deal values, upcoming appointments, and deals going cold" src="assets/web-pipeline.webp" /></a>
+  <a href="https://thelightcrm.com/"><img width="100%" alt="TheLight pipeline board: new leads, contacted, appointments, and customers, with deal values, upcoming appointments, and deals going cold" src="assets/web-pipeline.webp" /></a>
   <br />
   <sub><b>Pipeline:</b> every deal by stage, with appointments and leads going cold called out</sub>
   <br /><br />
-  <a href="https://thelightcrm.com/crm"><img width="100%" alt="TheLight customer list: job value, a health score, and overdue payments for each customer, with quick filters" src="assets/web-customers.webp" /></a>
+  <a href="https://thelightcrm.com/"><img width="100%" alt="TheLight customer list: job value, a health score, and overdue payments for each customer, with quick filters" src="assets/web-customers.webp" /></a>
   <br />
   <sub><b>Customers:</b> job value, health score, and overdue payments at a glance</sub>
   <br />
@@ -67,10 +67,11 @@ TheLight is the all-in-one CRM for small businesses and field sales teams: leads
 
 I designed and built TheLight end to end as a solo developer: native app, web app, backend, and billing.
 
-- **Native app:** one SwiftUI codebase for iPhone and iPad, with Swift Charts dashboards, MapKit routing and geofencing, and full light and dark support. It also runs on Apple silicon Macs as the iPad app.
+- **Native app:** one SwiftUI codebase for iPhone and iPad, with Swift Charts dashboards, MapKit routing and geofencing, SwiftData, WidgetKit home-screen widgets, App Intents shortcuts, Spotlight search, and full light and dark support. It also runs on Apple silicon Macs as the iPad app.
 - **Production web app:** React, TypeScript, Vite, and Tailwind, sharing a live Firebase backend with the iOS app
 - **Multi-tenant backend:** Firebase Auth, Cloud Firestore, Storage, and Cloud Functions, with per-company data isolation enforced in security rules and covered by rules unit tests
 - **Real payments:** Stripe invoice payments live in production, with subscription plan tiers enforced on both client and server
+- **Integrations:** QuickBooks, Facebook lead forms, Twilio calling and texting, and Resend email, all through Cloud Functions
 - **Ship-ready practices:** App Store privacy manifest, secrets kept out of source via config templates, automated tests with Vitest
 
 Runs on the web at [app.thelightcrm.com](https://app.thelightcrm.com), on iPhone and iPad, and on Apple silicon Macs.
@@ -90,6 +91,6 @@ Runs on the web at [app.thelightcrm.com](https://app.thelightcrm.com), on iPhone
 
 <br /><br />
 
-**Get in touch:** [eunitedws@gmail.com](mailto:eunitedws@gmail.com) · [Request a demo](https://thelightcrm.com/crm#demo)
+**Get in touch:** [eunitedws@gmail.com](mailto:eunitedws@gmail.com) · [Request a demo](https://thelightcrm.com/#demo)
 
 </div>
